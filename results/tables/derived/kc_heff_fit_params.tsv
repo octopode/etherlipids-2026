@@ -1,0 +1,2 @@
+branch	fit_model_id	fit_peg_pct	temperature_c	n_measured_points	a_hat	a_hat_se	a_mc_mean	a_mc_sd	a_mc_q025	a_mc_q975
+shared_fraction_pressure_fraction	categorical_shared_fraction_pressure_fraction		75.0	2	0.12081852885013161	0.0007128598403051801	0.12081629474745897	0.0007144791513192201	0.11940415719360321	0.1222109472444277

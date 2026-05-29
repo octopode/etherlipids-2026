@@ -1,0 +1,13 @@
+name: ppinv-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - matplotlib
+  - scipy
+  - pyyaml
+  - statsmodels
+  - openpyxl
+  - python-docx

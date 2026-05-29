@@ -1,0 +1,37 @@
+section	section_title	parameter	parameter_label	units	low	high	impact_rank	low_abs_delta	high_abs_delta	low_abs_pct_delta	high_abs_pct_delta
+(A)	$$-c_0$$ of unhosted samples at $$75^\circ\mathrm{C}$$	r_aniso	$$R_{\mathrm{aniso}}$$		2.00000E+00	4.00000E+00	1	1.00240E-03	1.29234E-03	3.663E+00	4.888E+00
+(A)	$$-c_0$$ of unhosted samples at $$75^\circ\mathrm{C}$$	kappa_v	$$\kappa_V$$	$$\mathrm{bar}^{-1}$$	3.50000E-05	5.50000E-05	2	4.91549E-04	5.80014E-04	1.857E+00	2.213E+00
+(A)	$$-c_0$$ of unhosted samples at $$75^\circ\mathrm{C}$$	ap0_pe	$$a_{p,0}^{\mathrm{PE}}$$	$$\mathrm{\AA}^2$$	6.22000E+01	6.62000E+01	3	4.45157E-04	4.15360E-04	1.085E+00	1.012E+00
+(A)	$$-c_0$$ of unhosted samples at $$75^\circ\mathrm{C}$$	alpha_a	$$\alpha_A$$	$$\mathrm{K}^{-1}$$	2.00000E-03	3.00000E-03	4	3.62900E-04	3.40247E-04	1.054E+00	9.844E-01
+(A)	$$-c_0$$ of unhosted samples at $$75^\circ\mathrm{C}$$	apsat_pe	$$a_{p,\mathrm{sat}}^{\mathrm{PE}}$$	$$\mathrm{\AA}^2$$	7.16000E+01	7.56000E+01	5	3.48720E-04	3.28371E-04	8.572E-01	8.072E-01
+(A)	$$-c_0$$ of unhosted samples at $$75^\circ\mathrm{C}$$	v_hc_dope_base	$$V_{\mathrm{HC}}^{\mathrm{DOPE}}$$	$$\mathrm{\AA}^3$$	8.35000E+02	8.75000E+02	6	3.32930E-04	3.34777E-04	8.089E-01	8.134E-01
+(A)	$$-c_0$$ of unhosted samples at $$75^\circ\mathrm{C}$$	delta_v_ether	$$\Delta V_{\mathrm{ether}}$$	$$\mathrm{\AA}^3$$	-2.00000E+01	-1.00000E+01	7	1.66697E-04	1.67159E-04	4.050E-01	4.061E-01
+(A)	$$-c_0$$ of unhosted samples at $$75^\circ\mathrm{C}$$	alpha_v	$$\alpha_V$$	$$\mathrm{K}^{-1}$$	8.00000E-04	1.20000E-03	8	1.43661E-04	1.43996E-04	3.708E-01	3.717E-01
+(A)	$$-c_0$$ of unhosted samples at $$75^\circ\mathrm{C}$$	ts_molar_volume	$$V_{\mathrm{TS}}$$	$$\mathrm{\AA}^3$$	6.30000E+02	7.10000E+02	9	3.90075E-05	2.73228E-05	1.207E-01	7.018E-02
+(A)	$$-c_0$$ of unhosted samples at $$75^\circ\mathrm{C}$$	v_ch2	$$V_{\mathrm{CH_2}}$$	$$\mathrm{\AA}^3$$	2.65000E+01	2.87000E+01	10	3.55275E-05	3.55479E-05	8.656E-02	8.661E-02
+(A)	$$-c_0$$ of unhosted samples at $$75^\circ\mathrm{C}$$	v_ch_ch	$$V_{\mathrm{CH{=}CH}}$$	$$\mathrm{\AA}^3$$	3.92000E+01	4.32000E+01	11	3.33948E-05	3.33764E-05	8.114E-02	8.109E-02
+(A)	$$-c_0$$ of unhosted samples at $$75^\circ\mathrm{C}$$	delta_ap_pc	$$\Delta a_p^{\mathrm{PC}}$$	$$\mathrm{\AA}^2$$	1.00000E+00	3.00000E+00	12	0.0E+00	0.0E+00	0.0E+00	0.0E+00
+(B)	$$-c_0$$ of guest lipids at $$35^\circ\mathrm{C}$$	r_aniso	$$R_{\mathrm{aniso}}$$		2.00000E+00	4.00000E+00	1	8.35128E-04	1.06161E-03	2.964E+00	3.768E+00
+(B)	$$-c_0$$ of guest lipids at $$35^\circ\mathrm{C}$$	kappa_v	$$\kappa_V$$	$$\mathrm{bar}^{-1}$$	3.50000E-05	5.50000E-05	2	4.11551E-04	4.86848E-04	1.461E+00	1.728E+00
+(B)	$$-c_0$$ of guest lipids at $$35^\circ\mathrm{C}$$	apsat_pe	$$a_{p,\mathrm{sat}}^{\mathrm{PE}}$$	$$\mathrm{\AA}^2$$	7.16000E+01	7.56000E+01	3	2.58579E-04	2.43577E-04	7.848E-01	7.392E-01
+(B)	$$-c_0$$ of guest lipids at $$35^\circ\mathrm{C}$$	v_hc_dope_base	$$V_{\mathrm{HC}}^{\mathrm{DOPE}}$$	$$\mathrm{\AA}^3$$	8.35000E+02	8.75000E+02	4	2.19080E-04	2.20118E-04	6.625E-01	6.657E-01
+(B)	$$-c_0$$ of guest lipids at $$35^\circ\mathrm{C}$$	alpha_a	$$\alpha_A$$	$$\mathrm{K}^{-1}$$	2.00000E-03	3.00000E-03	5	8.10357E-05	7.94652E-05	2.791E-01	2.737E-01
+(B)	$$-c_0$$ of guest lipids at $$35^\circ\mathrm{C}$$	ts_molar_volume	$$V_{\mathrm{TS}}$$	$$\mathrm{\AA}^3$$	6.30000E+02	7.10000E+02	6	3.71797E-05	3.42743E-05	1.230E-01	1.200E-01
+(B)	$$-c_0$$ of guest lipids at $$35^\circ\mathrm{C}$$	ap0_pe	$$a_{p,0}^{\mathrm{PE}}$$	$$\mathrm{\AA}^2$$	6.22000E+01	6.62000E+01	7	2.94525E-05	3.03914E-05	9.792E-02	1.010E-01
+(B)	$$-c_0$$ of guest lipids at $$35^\circ\mathrm{C}$$	alpha_v	$$\alpha_V$$	$$\mathrm{K}^{-1}$$	8.00000E-04	1.20000E-03	8	2.81581E-05	2.81659E-05	9.481E-02	9.484E-02
+(B)	$$-c_0$$ of guest lipids at $$35^\circ\mathrm{C}$$	delta_ap_pc	$$\Delta a_p^{\mathrm{PC}}$$	$$\mathrm{\AA}^2$$	1.00000E+00	3.00000E+00	9	2.01087E-05	2.00066E-05	7.124E-02	7.088E-02
+(B)	$$-c_0$$ of guest lipids at $$35^\circ\mathrm{C}$$	delta_v_ether	$$\Delta V_{\mathrm{ether}}$$	$$\mathrm{\AA}^3$$	-2.00000E+01	-1.00000E+01	10	2.19548E-05	2.19652E-05	6.510E-02	6.513E-02
+(B)	$$-c_0$$ of guest lipids at $$35^\circ\mathrm{C}$$	v_ch2	$$V_{\mathrm{CH_2}}$$	$$\mathrm{\AA}^3$$	2.65000E+01	2.87000E+01	11	4.59120E-06	4.59174E-06	1.436E-02	1.436E-02
+(B)	$$-c_0$$ of guest lipids at $$35^\circ\mathrm{C}$$	v_ch_ch	$$V_{\mathrm{CH{=}CH}}$$	$$\mathrm{\AA}^3$$	3.92000E+01	4.32000E+01	12	4.39220E-06	4.39179E-06	1.328E-02	1.328E-02
+(C)	$$h_{\mathrm{eff}}$$ of unhosted samples at $$75^\circ\mathrm{C}$$	r_aniso	$$R_{\mathrm{aniso}}$$		2.00000E+00	4.00000E+00	1	1.25486E+00	1.79704E+00	1.076E+01	1.542E+01
+(C)	$$h_{\mathrm{eff}}$$ of unhosted samples at $$75^\circ\mathrm{C}$$	kappa_v	$$\kappa_V$$	$$\mathrm{bar}^{-1}$$	3.50000E-05	5.50000E-05	2	6.25478E-01	8.21438E-01	5.365E+00	7.049E+00
+(C)	$$h_{\mathrm{eff}}$$ of unhosted samples at $$75^\circ\mathrm{C}$$	alpha_a	$$\alpha_A$$	$$\mathrm{K}^{-1}$$	2.00000E-03	3.00000E-03	3	3.49659E-01	3.09553E-01	3.001E+00	2.658E+00
+(C)	$$h_{\mathrm{eff}}$$ of unhosted samples at $$75^\circ\mathrm{C}$$	ap0_pe	$$a_{p,0}^{\mathrm{PE}}$$	$$\mathrm{\AA}^2$$	6.22000E+01	6.62000E+01	4	2.95588E-01	2.81619E-01	2.641E+00	2.512E+00
+(C)	$$h_{\mathrm{eff}}$$ of unhosted samples at $$75^\circ\mathrm{C}$$	apsat_pe	$$a_{p,\mathrm{sat}}^{\mathrm{PE}}$$	$$\mathrm{\AA}^2$$	7.16000E+01	7.56000E+01	5	2.66946E-01	2.33392E-01	2.374E+00	2.257E+00
+(C)	$$h_{\mathrm{eff}}$$ of unhosted samples at $$75^\circ\mathrm{C}$$	v_hc_dope_base	$$V_{\mathrm{HC}}^{\mathrm{DOPE}}$$	$$\mathrm{\AA}^3$$	8.35000E+02	8.75000E+02	6	2.54883E-01	2.53174E-01	2.190E+00	2.175E+00
+(C)	$$h_{\mathrm{eff}}$$ of unhosted samples at $$75^\circ\mathrm{C}$$	delta_v_ether	$$\Delta V_{\mathrm{ether}}$$	$$\mathrm{\AA}^3$$	-2.00000E+01	-1.00000E+01	7	1.13440E-01	1.12938E-01	1.081E+00	1.076E+00
+(C)	$$h_{\mathrm{eff}}$$ of unhosted samples at $$75^\circ\mathrm{C}$$	alpha_v	$$\alpha_V$$	$$\mathrm{K}^{-1}$$	8.00000E-04	1.20000E-03	8	1.07249E-01	1.09239E-01	9.684E-01	9.645E-01
+(C)	$$h_{\mathrm{eff}}$$ of unhosted samples at $$75^\circ\mathrm{C}$$	ts_molar_volume	$$V_{\mathrm{TS}}$$	$$\mathrm{\AA}^3$$	6.30000E+02	7.10000E+02	9	8.43493E-02	4.30647E-02	7.294E-01	3.709E-01
+(C)	$$h_{\mathrm{eff}}$$ of unhosted samples at $$75^\circ\mathrm{C}$$	v_ch2	$$V_{\mathrm{CH_2}}$$	$$\mathrm{\AA}^3$$	2.65000E+01	2.87000E+01	10	2.58233E-02	2.57992E-02	2.173E-01	2.213E-01
+(C)	$$h_{\mathrm{eff}}$$ of unhosted samples at $$75^\circ\mathrm{C}$$	v_ch_ch	$$V_{\mathrm{CH{=}CH}}$$	$$\mathrm{\AA}^3$$	3.92000E+01	4.32000E+01	11	2.53943E-02	2.54114E-02	2.182E-01	2.183E-01
+(C)	$$h_{\mathrm{eff}}$$ of unhosted samples at $$75^\circ\mathrm{C}$$	delta_ap_pc	$$\Delta a_p^{\mathrm{PC}}$$	$$\mathrm{\AA}^2$$	1.00000E+00	3.00000E+00	12	0.0E+00	0.0E+00	0.0E+00	0.0E+00

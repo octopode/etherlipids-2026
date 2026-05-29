@@ -1,0 +1,39 @@
+{
+  "claims": [
+    {
+      "id": "claim_kc_softening",
+      "title": "PEG-derived kc softening",
+      "template_plain": "To determine the effect of backbone linkage on kc, we measured this modulus in diacyl and monoalkyl POPE using osmotic stress (Parsegian et al. 1986; Rand et al. 1990). At 75°C, we resolved a softening effect of {pct_effect_plain}% from the alkyl linkage (P<{p_plain} by {test_plain} test). While apparent stiffness depended on the level of osmotic stress applied ({osmop_low_plain} vs. {osmop_high_plain} bar), a model fit to all data yielded kc values of {dag_pair_plain} and {aeg_pair_plain} kBT for diacyl and monoalkyl POPE (see Table S2).",
+      "template_markup": "To determine the effect of backbone linkage on <i>k</i><sub>c</sub>, we measured this modulus in diacyl and monoalkyl POPE using osmotic stress (Parsegian et al. 1986; Rand et al. 1990). At 75°C, we resolved a softening effect of {pct_effect_markup}% from the alkyl linkage (<i>P</i><{p_markup} by {test_markup} test). While apparent stiffness depended on the level of osmotic stress applied ({osmop_low_plain} vs. {osmop_high_plain} bar), a model fit to all data yielded <i>k</i><sub>c</sub> values of {dag_pair_markup} and {aeg_pair_markup} <i>k</i><sub>B</sub><i>T</i> for diacyl and monoalkyl POPE (see Table S2).",
+        "derivation": {
+          "method": "shared_fraction_kc_summary",
+          "percent_diff_model_id": "categorical_shared_fraction_pressure_fraction",
+          "percent_diff_scope": "shared_across_15_60_at_0bar",
+          "prediction_model_id": "categorical_shared_fraction_pressure_fraction",
+          "prediction_aggregation_method": "gls_pooled_across_peg_levels_with_shared_fraction",
+          "p_test": "one_sided_wald"
+        }
+    },
+    {
+      "id": "claim_transition_energy_decomposition",
+      "title": "Transition-energy decomposition at manuscript softening",
+      "template_plain": "Extending the sn-1 chain of diacyl PE from 16:0 to 18:0 produced a large increase in f_ces^Lα (Δf_ces^Lα = {chain_ces_plain}, a destabilization of Lα through -c0 and stiffening) but it also raised f_ces^HII by a comparable amount, so that the difference ΔΔf_mech between these contributions was insignificant ({chain_mech_plain}). Substituting the dialkyl for the diacyl backbone also augmented f_ces^Lα, but with no RCS penalty destabilizing HII, to give ΔΔf_mech = {deg_mech_plain}, favoring HII formation. The plasmenyl backbone exhibited similar destabilization of Lα and additionally stabilized HII, resulting in ΔΔf_mech of exceptionally large magnitude favoring HII ({apg_mech_plain}).",
+      "template_markup": "Extending the sn-1 chain of diacyl PE from 16:0 to 18:0 produced a large increase in <i>f</i><sub>ces</sub><sup>Lα</sup> (Δ<i>f</i><sub>ces</sub><sup>Lα</sup> = {chain_ces_markup}, a destabilization of Lα through -<i>c</i><sub>0</sub> and stiffening) but it also raised <i>f</i><sub>ces</sub><sup>HII</sup> by a comparable amount, so that the difference ΔΔ<i>f</i><sub>mech</sub> between these contributions was insignificant ({chain_mech_markup}). Substituting the dialkyl for the diacyl backbone also augmented <i>f</i><sub>ces</sub><sup>Lα</sup>, but with no RCS penalty destabilizing HII, to give ΔΔ<i>f</i><sub>mech</sub> = {deg_mech_markup}, favoring HII formation. The plasmenyl backbone exhibited similar destabilization of Lα and additionally stabilized HII, resulting in ΔΔ<i>f</i><sub>mech</sub> of exceptionally large magnitude favoring HII ({apg_mech_markup}).",
+        "derivation": {
+          "method": "transition_energy_claims_shared_fraction",
+          "transition_branch": "shared_fraction_pressure_fraction",
+          "sweep_value_pct": 18.480618,
+          "propagate_softening_uncertainty": false
+        }
+    },
+    {
+      "id": "claim_bilayer_kc_softening",
+      "title": "Bilayer kc softening in POPC GUVs",
+      "template_plain": "We also measured the bilayer bending modulus Kc in diacyl and monoalkyl POPC GUVs using optical tweezers and pipette aspiration (Fig. S2). This yielded rigidities of {dag_pair_plain} and {aeg_pair_plain} kBT at 21 °C. The similar effect size of {pct_effect_plain}% shows that ether linkage-mediated softening is largely independent of headgroup type and inter-leaflet coupling.",
+      "template_markup": "We also measured the bilayer bending modulus <i>K</i><sub>c</sub> in diacyl and monoalkyl POPC GUVs using optical tweezers and pipette aspiration (Fig. S2). This yielded rigidities of {dag_pair_markup} and {aeg_pair_markup} <i>k</i><sub>B</sub><i>T</i> at 21 °C. The similar effect size of {pct_effect_markup}% shows that ether linkage-mediated softening is largely independent of headgroup type and inter-leaflet coupling.",
+      "derivation": {
+        "method": "bilayer_kc_softening"
+      }
+    }
+  ]
+}

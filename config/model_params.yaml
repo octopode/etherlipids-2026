@@ -1,0 +1,104 @@
+references:
+  chen_rand_1998:
+    citation: "Chen, Z. and Rand, R. P. (1998). Comparative Study of the Effects of Several n-Alkanes on Phospholipid Hexagonal Phases. Biophysical Journal 74(2):944-952."
+    doi: "10.1016/S0006-3495(98)77807-5"
+  petrache_2004:
+    citation: "Petrache, H. I. et al. (2004). Structure and fluctuations of charged phosphatidylserine bilayers in the absence of salt. Biophysical Journal 86(3):1574-1586."
+    doi: "10.1016/S0006-3495(04)74225-8"
+  nagle_tristram_nagle_2000:
+    citation: "Nagle, J. F. and Tristram-Nagle, S. (2000). Structure of lipid bilayers. BBA Reviews on Biomembranes 1469(3):159-195."
+    doi: "10.1016/S0304-4157(00)00016-2"
+  nagle_2019_sim2:
+    citation: "Nagle, J. F. et al. (2019). Revisiting volumes of lipid components in bilayers. Journal of Physical Chemistry B 123(12):2697-2709."
+    doi: "10.1021/acs.jpcb.8b12010"
+  kucerka_2005:
+    citation: "Kucerka, N. et al. (2005). Lipid bilayer structure determined by the simultaneous analysis of neutron and X-ray scattering data. Biophysical Journal 88(4):2626-2637."
+    doi: "10.1529/biophysj.104.056606"
+  rand_1990:
+    citation: "Rand, R. P. et al. (1990). Membrane curvature, lipid segregation, and structural transitions for phospholipids under dual-solvent stress. Biochemistry 29(1):76-87."
+    doi: "10.1021/bi00453a010"
+  greenwood_2006:
+    citation: "Greenwood, A. I. et al. (2006). Physical properties of ether lipid membranes. Chemistry and Physics of Lipids 143:1-10."
+    doi: "10.1016/j.chemphyslip.2006.04.002"
+  bravanza_1986_proxy:
+    citation: "Proxy anisotropy scaling carried forward from planning discussion; HII-specific hydrostatic area compressibility remains semi-empirical."
+    doi: null
+
+model:
+  reference_temperature_c: 20.0
+  reference_pressure_bar: 1.0
+  ts_molecular_weight: 322.6
+  ts_molar_volume: 670.0
+  alpha_v: 1.0e-3
+  kappa_v: 4.5e-5
+  alpha_a: 2.5e-3
+  r_aniso: 3.0
+  ap0_pe: 64.2
+  delta_ap_pc: 2.0
+  apsat_pe: 73.6
+  v_hc_dope_base: 855.0
+  v_ch2: 27.6
+  v_ch_ch: 41.2
+  delta_v_ether: -15.0
+
+lipids:
+  DOPE-DAG:
+    headgroup: "PE"
+    molecular_weight: 744.0
+    delta_ch2_pairs_from_dope: 0
+    delta_double_bonds_from_dope: 0
+    delta_ether_linkages_from_dope: 0
+  POPE-DAG:
+    headgroup: "PE"
+    molecular_weight: 718.0
+    delta_ch2_pairs_from_dope: -1
+    delta_double_bonds_from_dope: -1
+    delta_ether_linkages_from_dope: 0
+  POPE-AEG:
+    headgroup: "PE"
+    molecular_weight: 704.0
+    delta_ch2_pairs_from_dope: -1
+    delta_double_bonds_from_dope: -1
+    delta_ether_linkages_from_dope: 1
+  POPE-DEG:
+    headgroup: "PE"
+    molecular_weight: 690.0
+    delta_ch2_pairs_from_dope: -1
+    delta_double_bonds_from_dope: -1
+    delta_ether_linkages_from_dope: 2
+  SOPE-DAG:
+    headgroup: "PE"
+    molecular_weight: 746.1
+    delta_ch2_pairs_from_dope: 0
+    delta_double_bonds_from_dope: -1
+    delta_ether_linkages_from_dope: 0
+  SOPE-APG:
+    headgroup: "PE"
+    molecular_weight: 730.1
+    delta_ch2_pairs_from_dope: 0
+    delta_double_bonds_from_dope: -1
+    delta_ether_linkages_from_dope: 1
+  POPC-DAG:
+    headgroup: "PC"
+    molecular_weight: 760.1
+    delta_ch2_pairs_from_dope: -1
+    delta_double_bonds_from_dope: -1
+    delta_ether_linkages_from_dope: 0
+  POPC-AEG:
+    headgroup: "PC"
+    molecular_weight: 746.1
+    delta_ch2_pairs_from_dope: -1
+    delta_double_bonds_from_dope: -1
+    delta_ether_linkages_from_dope: 1
+  SOPC-DAG:
+    headgroup: "PC"
+    molecular_weight: 788.1
+    delta_ch2_pairs_from_dope: 0
+    delta_double_bonds_from_dope: -1
+    delta_ether_linkages_from_dope: 0
+  SOPC-APG:
+    headgroup: "PC"
+    molecular_weight: 772.1
+    delta_ch2_pairs_from_dope: 0
+    delta_double_bonds_from_dope: -1
+    delta_ether_linkages_from_dope: 1

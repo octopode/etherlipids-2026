@@ -1,0 +1,44 @@
+Myxococcus xanthus
+Arabidopsis
+Metamonada
+Discoba
+Thozetella
+Trichoderma
+Saccharomyces
+Lachancea
+Metamonada
+Capsaspora owczarzaki
+Tjalfiella tristoma
+Beroe cucumis
+Bathocyroe fosteri
+Euplokamis dunlapae
+Homarus gammarus
+Heliothis virescens
+Donax trunculus
+Pteria
+Unio terminalis
+Callista
+Mactra corallina
+Potomida littoralis
+Corbicula fluminalis
+Mytilus galloprovincialis
+Homo sapiens
+Mus musculus
+Carcharhinus plumbeus
+Prionace glauca
+Alopias vulpinus
+Lamna ditropis
+Sphaerotylus borealis
+Polymastia
+Suberites domuncula
+Oscarella lobularis
+Hymedesmia
+Mycale
+Phakellia
+Myxilla
+Halichondria
+Haliclona
+Dysidea
+Plocamiaceae
+Hymeniacidon
+Gellius

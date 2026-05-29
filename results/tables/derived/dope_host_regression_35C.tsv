@@ -1,0 +1,2 @@
+temperature_c	model_formula	intercept	slope	r_squared	n_points	samples
+35.0	c_host = intercept + slope * press_bar	-0.03398615374049367	2.7215966267314063e-06	0.6781110192922633	143	JWL0322,JWM0005,JWM0037

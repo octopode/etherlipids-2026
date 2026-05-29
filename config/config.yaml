@@ -1,0 +1,115 @@
+# Configuration for the pivotal-plane invariant SAXS workflow
+
+raw_data_tsv: "data/processed/tidydata/qvals_hii_purewater.tsv"
+peg_data_tsv: "data/processed/tidydata/qvals_hii_peg.tsv"
+transition_data_tsv: "data/processed/tidydata/hii-la_presstrans.tsv"
+params_file: "config/model_params.yaml"
+sensitivity_params_file: "config/sensitivity.yaml"
+claims_spec_file: "config/claim_spec.json"
+
+outputs:
+  central_tsv: "results/tables/central/ppinv_central_estimates.tsv"
+  peg_central_tsv: "results/tables/central/ppinv_peg_central_estimates.tsv"
+  pure_lipids_plot: "results/figures/scratch/c0_unhosted_v_P_ppinv_central.pdf"
+  pure_lipids_h_eff_plot: "results/figures/scratch/h_eff_unhosted_v_P_ppinv_central.pdf"
+  dope_host_plot: "results/figures/scratch/DOPE-DAG_3samps_35C_ppinv_central.pdf"
+  dope_host_h_eff_plot: "results/figures/scratch/DOPE-DAG_3samps_35C_h_eff_ppinv_central.pdf"
+  host_regression_tsv: "results/tables/derived/dope_host_regression_35C.tsv"
+  guest_tsv: "results/tables/derived/guest_curvatures_35C.tsv"
+  hosted_guest_plot: "results/figures/scratch/c0_hosted_v_P_guest_35C_central.pdf"
+  hosted_h_eff_plot: "results/figures/scratch/h_eff_hosted_v_P_35C_central.pdf"
+  local_models_tsv: "results/tables/models/local_ols_predictions.tsv"
+  global_models_tsv: "results/tables/models/global_robust_predictions.tsv"
+  global_fit_coeffs_tsv: "results/tables/models/global_robust_coefficients.tsv"
+  global_model_summary_tsv: "results/tables/models/global_model_summary.tsv"
+  h_eff_model_comparison_tsv: "results/tables/models/h_eff_model_comparison.tsv"
+  manuscript_main_plot: "results/figures/main/manuscript_Fig3_AB_ppinv.pdf"
+  manuscript_kc_panel_plot: "results/figures/main/manuscript_Fig3_C_ppinv.pdf"
+  diagnostic_local_c_plot: "results/figures/scratch/diagnostic_local_c_fits.pdf"
+  diagnostic_local_h_eff_plot: "results/figures/scratch/diagnostic_local_h_eff_fits.pdf"
+  diagnostic_local_c_guest_plot: "results/figures/scratch/diagnostic_local_c_guest_fits.pdf"
+  diagnostic_global_c_plot: "results/figures/scratch/diagnostic_global_c_robust.pdf"
+  diagnostic_global_h_eff_plot: "results/figures/scratch/diagnostic_global_h_eff_robust.pdf"
+  peg_d_spacing_combined_plot: "results/figures/supp/manuscript_FigS1_peg_d_spacing_and_kc_heff.pdf"
+  peg_kc_prepared_rowwise_tsv: "results/tables/derived/peg_kc_prepared_rowwise.tsv"
+  peg_kc_branch_summary_tsv: "results/tables/derived/peg_kc_branch_summary.tsv"
+  peg_kc_branch_coeffs_tsv: "results/tables/derived/peg_kc_branch_coefficients.tsv"
+  peg_kc_branch_predictions_tsv: "results/tables/derived/peg_kc_branch_predictions.tsv"
+  peg_kc_branch_rowwise_tsv: "results/tables/derived/peg_kc_branch_rowwise.tsv"
+  peg_kc_percent_diff_tsv: "results/tables/derived/peg_kc_percent_diff.tsv"
+  peg_kc_branch_ic_plot: "results/figures/scratch/peg_kc_branch_ic_compare.pdf"
+  kc_heff_fit_tsv: "results/tables/derived/kc_heff_fit_params.tsv"
+  kc_heff_points_tsv: "results/tables/derived/kc_heff_points.tsv"
+  hii_la_transition_kc_tsv_pattern: "results/tables/derived/hii_la_transition_kc_sweep_{branch}.tsv"
+  hii_la_transition_absolute_tsv_pattern: "results/tables/derived/hii_la_transition_absolute_{branch}.tsv"
+  hii_la_transition_pairwise_tsv_pattern: "results/tables/derived/hii_la_transition_pairwise_{branch}.tsv"
+  hii_la_transition_profile_tsv_pattern: "results/tables/derived/hii_la_transition_profile_{branch}.tsv"
+  hii_la_transition_pairwise_plot_pattern: "results/figures/scratch/hii_la_transition_pairwise_sweep_{branch}.pdf"
+  manuscript_fig5_de_plot: "results/figures/main/manuscript_Fig5_DE_transition_mech.pdf"
+  manuscript_figs5_transition_decomp_plot: "results/figures/supp/manuscript_FigS4_transition_decomp.pdf"
+  manuscript_fig1a_asset: "results/figures/main/manuscript_Fig1_A_bacteria_tree.pdf"
+  diagnostic_fig1a_plot: "results/figures/scratch/diagnostic_Fig1_A_bacteria_tree.pdf"
+  manuscript_fig1b_asset: "results/figures/main/manuscript_Fig1_B_euk_tree.pdf"
+  manuscript_fig1c_plot: "results/figures/main/manuscript_Fig1_C_plasmalogen_bias.pdf"
+  manuscript_fig2b_plot: "results/figures/main/manuscript_Fig2_B_fusion_traces.pdf"
+  manuscript_fig2c_plot: "results/figures/main/manuscript_Fig2_C_fusion_rates.pdf"
+  manuscript_fig2e_plot: "results/figures/main/manuscript_Fig2_E_phase_diagram.pdf"
+  manuscript_fig3d_plot: "results/figures/main/manuscript_Fig3_D_dsc.pdf"
+  manuscript_fig4_bc_plot: "results/figures/main/manuscript_Fig4_B_md_profile.pdf"
+  manuscript_fig4_luzzatti_plot: "results/figures/main/manuscript_Fig4_C_luzzatti_thickness.pdf"
+  manuscript_fig4d_plot: "results/figures/main/manuscript_Fig4_D_claurdan_gp.pdf"
+  manuscript_figs3_plot: "results/figures/supp/manuscript_FigS3_hpfs.pdf"
+  supp_table_s1_tsv: "results/tables/supp/Table_S1_tier1_sensitivity_individual_parameters.tsv"
+  supp_table_s1_docx: "results/tables/supp/Table_S1_tier1_sensitivity_individual_parameters.docx"
+  supp_table_s2_tsv: "results/tables/supp/Table_S2_tier2_sensitivity_pairwise_interactions.tsv"
+  supp_table_s2_docx: "results/tables/supp/Table_S2_tier2_sensitivity_pairwise_interactions.docx"
+  supp_table_s3_tsv: "results/tables/supp/Table_S3_model_specifications_fitted_parameters_predictions.tsv"
+  supp_table_s3_docx: "results/tables/supp/Table_S3_model_specifications_fitted_parameters_predictions.docx"
+  supp_table_s4_tsv: "results/tables/supp/Table_S4_pairwise_z_tests_mechanical_properties.tsv"
+  supp_table_s4_docx: "results/tables/supp/Table_S4_pairwise_z_tests_mechanical_properties.docx"
+  supp_table_s5_tsv: "results/tables/supp/Table_S5_experiment_vs_simulation_comparisons.tsv"
+  supp_table_s5_docx: "results/tables/supp/Table_S5_experiment_vs_simulation_comparisons.docx"
+  claim_values_json: "results/text/claims/claim_values.json"
+  claims_text: "results/text/claims/claims_filled.txt"
+  claims_docx: "results/text/claims/claims_filled.docx"
+
+plotting:
+  pure_lipids_temperature_c: 75
+
+host_regression:
+  temperature_c: 35
+  host_sample_ids:
+    - "JWL0322"
+    - "JWM0005"
+    - "JWM0037"
+
+peg_analysis:
+  sample_ids:
+    - "JWM0028"
+    - "JWM0071"
+    - "JWM0073"
+    - "JWM0075"
+    - "JWM0077"
+    - "JWM0079"
+  lipid_order:
+    - "POPE-DAG"
+    - "POPE-AEG"
+  temperature_c: 75
+  kbt_temperature_c: 75
+  primary_branch: "shared_fraction_pressure_fraction"
+
+transition_analysis:
+  temperature_c: 75
+  relaxed_ts_threshold: 0.1
+  kc_branches:
+    - "shared_fraction_pressure_fraction"
+  sweep_min: 0.0
+  sweep_max: 40.0
+  sweep_points: 41
+  n_draws: 50000
+  seed: 20260427
+  manuscript_branch: "shared_fraction_pressure_fraction"
+  manuscript_sweep_value: 18.480618
+  profile_pressure_min: 0.0
+  profile_pressure_max: 2000.0
+  profile_pressure_step: 25.0

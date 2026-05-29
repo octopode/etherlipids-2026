@@ -1,0 +1,35 @@
+model_id	lipid_guest	peg_pct	pred_press_bar	k_c_pred_0bar	k_c_pred_0bar_sem	plot_category	backbone	headgroup	chain_group	aggregation_method
+categorical_peg	POPE-AEG	15.0	0.0	4.143951434066068	0.09748712462324233	POPx-AEG	AEG	PE	POPx	
+categorical_peg	POPE-AEG	60.0	0.0	16.925113905667317	0.08485449579115842	POPx-AEG	AEG	PE	POPx	
+categorical_peg	POPE-DAG	15.0	0.0	4.706950975810269	0.08958639846142022	POPx-DAG	DAG	PE	POPx	
+categorical_peg	POPE-DAG	60.0	0.0	20.808929232608193	0.09277279660406892	POPx-DAG	DAG	PE	POPx	
+categorical_shared_fraction	POPE-AEG		0.0	10.06688318289975	0.0637008534007485	POPx-AEG	AEG	PE	POPx	gls_pooled_across_peg_levels_with_shared_fraction
+categorical_shared_fraction	POPE-AEG	15.0	0.0	3.8988364929001342	0.07982363116878131	POPx-AEG	AEG	PE	POPx	
+categorical_shared_fraction	POPE-AEG	60.0	0.0	16.960774857277674	0.09263075463733536	POPx-AEG	AEG	PE	POPx	
+categorical_shared_fraction	POPE-DAG		0.0	12.33604045143322	0.07041566613409185	POPx-DAG	DAG	PE	POPx	gls_pooled_across_peg_levels_with_shared_fraction
+categorical_shared_fraction	POPE-DAG	15.0	0.0	4.777665918646933	0.09622995678451236	POPx-DAG	DAG	PE	POPx	
+categorical_shared_fraction	POPE-DAG	60.0	0.0	20.78387132597687	0.1016476409402086	POPx-DAG	DAG	PE	POPx	
+categorical_shared_fraction_fixed_pressure	POPE-AEG		0.0	9.15308265603719	0.16955411163817288	POPx-AEG	AEG	PE	POPx	gls_pooled_across_peg_levels_with_shared_fraction
+categorical_shared_fraction_fixed_pressure	POPE-AEG	15.0	0.0	4.845055776630006	0.17367693710743792	POPx-AEG	AEG	PE	POPx	
+categorical_shared_fraction_fixed_pressure	POPE-AEG	60.0	0.0	16.00207289913891	0.20831133686737294	POPx-AEG	AEG	PE	POPx	
+categorical_shared_fraction_fixed_pressure	POPE-DAG		0.0	11.24321198161766	0.18637438148069507	POPx-DAG	DAG	PE	POPx	gls_pooled_across_peg_levels_with_shared_fraction
+categorical_shared_fraction_fixed_pressure	POPE-DAG	15.0	0.0	5.951436385585614	0.20231659267477597	POPx-DAG	DAG	PE	POPx	
+categorical_shared_fraction_fixed_pressure	POPE-DAG	60.0	0.0	19.65618628295132	0.2244938420348674	POPx-DAG	DAG	PE	POPx	
+categorical_shared_fraction_pressure_fraction	POPE-AEG		0.0	8.416053721600356	0.07184198064360033	POPx-AEG	AEG	PE	POPx	gls_pooled_across_peg_levels_with_shared_fraction
+categorical_shared_fraction_pressure_fraction	POPE-AEG	15.0	0.0	3.935698876942657	0.08242481091044379	POPx-AEG	AEG	PE	POPx	
+categorical_shared_fraction_pressure_fraction	POPE-AEG	60.0	0.0	16.984203333994166	0.11102820140415846	POPx-AEG	AEG	PE	POPx	
+categorical_shared_fraction_pressure_fraction	POPE-DAG		0.0	10.323991029284098	0.08384173364539596	POPx-DAG	DAG	PE	POPx	gls_pooled_across_peg_levels_with_shared_fraction
+categorical_shared_fraction_pressure_fraction	POPE-DAG	15.0	0.0	4.827930196694738	0.09922751640037573	POPx-DAG	DAG	PE	POPx	
+categorical_shared_fraction_pressure_fraction	POPE-DAG	60.0	0.0	20.83455841181942	0.13164555427000046	POPx-DAG	DAG	PE	POPx	
+helfrich_quartic	POPE-AEG		0.0	0.0	0.0	POPx-AEG	AEG	PE	POPx	
+helfrich_quartic	POPE-DAG		0.0	1.5563966254661795e-79	1.0618869455637785e-80	POPx-DAG	DAG	PE	POPx	
+lipid_specific_pressure	POPE-AEG		0.0	11.461683484252944	2.0096638674673453	POPx-AEG	AEG	PE	POPx	
+lipid_specific_pressure	POPE-DAG		0.0	10.944035245942592	2.3851392691012485	POPx-DAG	DAG	PE	POPx	
+peg_interaction	POPE-AEG	15.0	0.0	4.474477496890644	0.3232818959089546	POPx-AEG	AEG	PE	POPx	
+peg_interaction	POPE-AEG	60.0	0.0	16.499802117443753	0.32808843910118973	POPx-AEG	AEG	PE	POPx	
+peg_interaction	POPE-DAG	15.0	0.0	6.602719036217247	0.33096829697199204	POPx-DAG	DAG	PE	POPx	
+peg_interaction	POPE-DAG	60.0	0.0	18.628043656770355	0.3260656521215451	POPx-DAG	DAG	PE	POPx	
+shared_pressure	POPE-AEG		0.0	10.210295918012402	1.7195369486789678	POPx-AEG	AEG	PE	POPx	
+shared_pressure	POPE-DAG		0.0	12.900215695306327	1.7373150991998783	POPx-DAG	DAG	PE	POPx	
+strain_stiffening	POPE-AEG		0.0	0.0	0.0	POPx-AEG	AEG	PE	POPx	
+strain_stiffening	POPE-DAG		0.0	1.1106377755552412e-39	4.905173089568711e-41	POPx-DAG	DAG	PE	POPx	

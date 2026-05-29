@@ -1,0 +1,221 @@
+{
+  "claims": [
+    {
+      "id": "claim_kc_softening",
+      "title": "PEG-derived kc softening",
+      "placeholders": {
+        "pct_effect_plain": "18.48\u00b10.75",
+        "pct_effect_markup": "18.48\u00b10.75",
+        "p_plain": "10^-135",
+        "p_markup": "10<sup>-135</sup>",
+        "test_plain": "one-sided Wald",
+        "test_markup": "one-sided Wald",
+        "osmop_low_plain": "0.946",
+        "osmop_high_plain": "48.0",
+        "dag_pair_plain": "10.324\u00b10.084",
+        "dag_pair_markup": "10.324\u00b10.084",
+        "aeg_pair_plain": "8.416\u00b10.072",
+        "aeg_pair_markup": "8.416\u00b10.072"
+      },
+      "summary": {
+        "percent_diff_kc": 18.480617643621144,
+        "percent_diff_sem": 0.7473803839307658,
+        "p_value_gt0": 2.7278796848738543e-135,
+        "log10_p_value_gt0": -134.56417478846862,
+        "dag_kc": 10.323991029284098,
+        "dag_kc_se": 0.0838417336453959,
+        "aeg_kc": 8.416053721600356,
+        "aeg_kc_se": 0.0718419806436003,
+        "osmop_low_bar": 0.9455955170354,
+        "osmop_high_bar": 48.01309482416481
+      },
+      "details": [
+        {
+          "model_id": "categorical_shared_fraction_pressure_fraction",
+          "lipid_guest": "POPE-AEG",
+          "peg_pct": NaN,
+          "pred_press_bar": 0.0,
+          "k_c_pred_0bar": 8.416053721600356,
+          "k_c_pred_0bar_sem": 0.0718419806436003,
+          "plot_category": "POPx-AEG",
+          "backbone": "AEG",
+          "headgroup": "PE",
+          "chain_group": "POPx",
+          "aggregation_method": "gls_pooled_across_peg_levels_with_shared_fraction"
+        },
+        {
+          "model_id": "categorical_shared_fraction_pressure_fraction",
+          "lipid_guest": "POPE-DAG",
+          "peg_pct": NaN,
+          "pred_press_bar": 0.0,
+          "k_c_pred_0bar": 10.323991029284098,
+          "k_c_pred_0bar_sem": 0.0838417336453959,
+          "plot_category": "POPx-DAG",
+          "backbone": "DAG",
+          "headgroup": "PE",
+          "chain_group": "POPx",
+          "aggregation_method": "gls_pooled_across_peg_levels_with_shared_fraction"
+        }
+      ]
+    },
+    {
+      "id": "claim_transition_energy_decomposition",
+      "title": "Transition-energy decomposition at manuscript softening",
+      "placeholders": {
+        "chain_ces_plain": "1.586\u00b10.063 \u00d710^-3 kBT/\u00c5^2",
+        "chain_ces_markup": "1.586\u00b10.063 <i>\u00d7</i>10<sup>-3</sup> <i>k</i><sub>B</sub><i>T</i>/\u00c5<sup>2</sup>",
+        "chain_mech_plain": "-4.3\u00b14.7 \u00d710^-4 kBT/\u00c5^2",
+        "chain_mech_markup": "-4.3\u00b14.7 <i>\u00d7</i>10<sup>-4</sup> <i>k</i><sub>B</sub><i>T</i>/\u00c5<sup>2</sup>",
+        "deg_mech_plain": "-1.40\u00b10.34 \u00d710^-3 kBT/\u00c5^2",
+        "deg_mech_markup": "-1.40\u00b10.34 <i>\u00d7</i>10<sup>-3</sup> <i>k</i><sub>B</sub><i>T</i>/\u00c5<sup>2</sup>",
+        "apg_mech_plain": "-2.82\u00b10.56 \u00d710^-3 kBT/\u00c5^2",
+        "apg_mech_markup": "-2.82\u00b10.56 <i>\u00d7</i>10<sup>-3</sup> <i>k</i><sub>B</sub><i>T</i>/\u00c5<sup>2</sup>"
+      },
+      "summary": {
+        "scenario_softening_pct": 18.480618,
+        "scenario_softening_pct_sem": 0.0,
+        "chain_ces": 0.0015860114783367,
+        "chain_mech": -0.0004252779409515,
+        "deg_ces": 0.001119984875647066,
+        "deg_mech": -0.0013997009539185455,
+        "apg_ces": 0.001381199752021707,
+        "apg_mech": -0.0028157321025687907,
+        "chain_ces_sd": 6.315506349527409e-05,
+        "chain_mech_sd": 0.0004699626312499,
+        "deg_ces_sd": 4.09237430337081e-05,
+        "deg_mech_sd": 0.00034084407301601406,
+        "apg_ces_sd": 6.217983116169314e-05,
+        "apg_mech_sd": 0.0005624908157030431
+      },
+      "details": {
+        "chain_ces": {
+          "mean": 0.0015860114783367,
+          "conditional_sd": 6.315506349527409e-05,
+          "slope_per_pct": 0.0,
+          "total_sd": 6.315506349527409e-05,
+          "q025": 0.0014622298284446224,
+          "q975": 0.0017097931282287775
+        },
+        "chain_mech": {
+          "mean": -0.0004252779409515,
+          "conditional_sd": 0.0004699626312499,
+          "slope_per_pct": 0.0,
+          "total_sd": 0.0004699626312499,
+          "q025": -0.001346387772280982,
+          "q975": 0.000495831890377982
+        },
+        "deg_ces": {
+          "mean": 0.001119984875647066,
+          "conditional_sd": 4.09237430337081e-05,
+          "slope_per_pct": 0.0,
+          "total_sd": 4.09237430337081e-05,
+          "q025": 0.0010397758131884263,
+          "q975": 0.0012001939381057058
+        },
+        "deg_mech": {
+          "mean": -0.0013997009539185455,
+          "conditional_sd": 0.00034084407301601406,
+          "slope_per_pct": 0.0,
+          "total_sd": 0.00034084407301601406,
+          "q025": -0.0020677430613738734,
+          "q975": -0.0007316588464632175
+        },
+        "apg_ces": {
+          "mean": 0.001381199752021707,
+          "conditional_sd": 6.217983116169314e-05,
+          "slope_per_pct": 0.0,
+          "total_sd": 6.217983116169314e-05,
+          "q025": 0.0012593295223800069,
+          "q975": 0.001503069981663407
+        },
+        "apg_mech": {
+          "mean": -0.0028157321025687907,
+          "conditional_sd": 0.0005624908157030431,
+          "slope_per_pct": 0.0,
+          "total_sd": 0.0005624908157030431,
+          "q025": -0.003918193842981312,
+          "q975": -0.0017132703621562692
+        }
+      }
+    },
+    {
+      "id": "claim_bilayer_kc_softening",
+      "title": "Bilayer kc softening in POPC GUVs",
+      "placeholders": {
+        "dag_pair_plain": "20.61\u00b10.92",
+        "dag_pair_markup": "20.61\u00b10.92",
+        "aeg_pair_plain": "15.64\u00b10.80",
+        "aeg_pair_markup": "15.64\u00b10.80",
+        "pct_effect_plain": "24.1\u00b15.1",
+        "pct_effect_markup": "24.1\u00b15.1"
+      },
+      "summary": {
+        "dag_kc_mean": 20.614496666666668,
+        "dag_kc_sem": 0.9176660923536163,
+        "aeg_kc_mean": 15.644868888888888,
+        "aeg_kc_sem": 0.795915737884573,
+        "pct_softening": 24.107441758758014,
+        "pct_softening_sem": 5.130354534998307,
+        "dag_n_experiments": 4,
+        "aeg_n_experiments": 3
+      },
+      "details": {
+        "experiment_means": [
+          {
+            "lipid": "POPC-AEG",
+            "expt": 1,
+            "kc_bi": 16.645866666666667
+          },
+          {
+            "lipid": "POPC-AEG",
+            "expt": 2,
+            "kc_bi": 14.072480000000002
+          },
+          {
+            "lipid": "POPC-AEG",
+            "expt": 3,
+            "kc_bi": 16.21626
+          },
+          {
+            "lipid": "POPC-DAG",
+            "expt": 1,
+            "kc_bi": 19.389566666666667
+          },
+          {
+            "lipid": "POPC-DAG",
+            "expt": 2,
+            "kc_bi": 18.88404
+          },
+          {
+            "lipid": "POPC-DAG",
+            "expt": 3,
+            "kc_bi": 22.88062
+          },
+          {
+            "lipid": "POPC-DAG",
+            "expt": 4,
+            "kc_bi": 21.30376
+          }
+        ],
+        "summary": [
+          {
+            "index": 0,
+            "lipid": "POPC-AEG",
+            "mean": 15.644868888888888,
+            "std": 1.3785664965597535,
+            "count": 3,
+            "sem": 0.795915737884573
+          },
+          {
+            "index": 1,
+            "lipid": "POPC-DAG",
+            "mean": 20.614496666666668,
+            "std": 1.8353321847072326,
+            "count": 4,
+            "sem": 0.9176660923536163
+          }
+        ]
+      }
+    }
+  ]
+}

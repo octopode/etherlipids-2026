@@ -1,0 +1,44 @@
+query	matched_name	ott_id	score	is_approximate_match	n_candidates
+myxococcus xanthus	Myxococcus xanthus	939454	1.0	False	1
+arabidopsis	Arabidopsis	309275	1.0	False	1
+metamonada	Metamonada	5246121	1.0	False	1
+discoba	Discoba	5246120	1.0	False	1
+thozetella	Thozetella	517520	1.0	False	1
+trichoderma	Hypocrea	359501	1.0	False	6
+saccharomyces	Saccharomyces	908546	1.0	False	1
+lachancea	Lachancea	564854	1.0	False	1
+capsaspora owczarzaki	Capsaspora owczarzaki	1053060	1.0	False	1
+tjalfiella tristoma	Tjalfiella tristoma	3684185	1.0	False	1
+beroe cucumis	Beroe cucumis	58281	1.0	False	2
+bathocyroe fosteri	Bathocyroe fosteri	3684241	1.0	False	1
+euplokamis dunlapae	Euplokamis dunlapae	3684065	1.0	False	1
+homarus gammarus	Homarus gammarus	28244	1.0	False	1
+heliothis virescens	Heliothis virescens	742356	1.0	False	1
+donax trunculus	Donax trunculus	256664	1.0	False	1
+pteria	Pteria	892317	1.0	False	1
+unio terminalis	Unio terminalis	6341041	1.0	False	1
+callista	Callista	5728117	1.0	False	3
+mactra corallina	Mactra stultorum	859166	1.0	False	1
+potomida littoralis	Potomida littoralis	622478	1.0	False	1
+corbicula fluminalis	Corbicula fluminalis	560196	1.0	False	1
+mytilus galloprovincialis	Mytilus galloprovincialis	423885	1.0	False	1
+homo sapiens	Homo sapiens	770315	1.0	False	1
+mus musculus	Mus musculus	542509	1.0	False	1
+carcharhinus plumbeus	Carcharhinus plumbeus	400246	1.0	False	1
+prionace glauca	Prionace glauca	361523	1.0	False	1
+alopias vulpinus	Alopias vulpinus	1077204	1.0	False	1
+lamna ditropis	Lamna ditropis	950993	1.0	False	1
+sphaerotylus borealis	Sphaerotylus borealis	2839127	1.0	False	1
+polymastia	Polymastia	623031	1.0	False	1
+suberites domuncula	Suberites domuncula	127353	1.0	False	1
+oscarella lobularis	Oscarella lobularis	7587	1.0	False	1
+hymedesmia	Hymedesmia	253722	1.0	False	1
+mycale	Mycale	1026107	1.0	False	1
+phakellia	Phakellia	779640	1.0	False	1
+myxilla	Myxilla	901000	1.0	False	1
+halichondria	Halichondria	119450	1.0	False	1
+haliclona	Haliclona	588763	1.0	False	2
+dysidea	Dysidea	197752	1.0	False	1
+plocamiaceae	Plocamiaceae	510355	1.0	False	1
+hymeniacidon	Hymeniacidon	119447	1.0	False	1
+gellius	Gellius	2835132	1.0	False	1

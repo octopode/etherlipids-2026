@@ -1,0 +1,85 @@
+tier1:
+  parameters:
+    ap0_pe:
+      path: "model.ap0_pe"
+      low: 62.2
+      high: 66.2
+      family: "ap_family"
+    delta_ap_pc:
+      path: "model.delta_ap_pc"
+      low: 1.0
+      high: 3.0
+      family: "ap_family"
+    apsat_pe:
+      path: "model.apsat_pe"
+      low: 71.6
+      high: 75.6
+      family: "ap_family"
+    alpha_v:
+      path: "model.alpha_v"
+      low: 8.0e-4
+      high: 1.2e-3
+      family: "volume_tp_family"
+    kappa_v:
+      path: "model.kappa_v"
+      low: 3.5e-5
+      high: 5.5e-5
+      family: "volume_tp_family"
+    alpha_a:
+      path: "model.alpha_a"
+      low: 2.0e-3
+      high: 3.0e-3
+      family: "area_tp_family"
+    r_aniso:
+      path: "model.r_aniso"
+      low: 2.0
+      high: 4.0
+      family: "area_tp_family"
+    ts_molar_volume:
+      path: "model.ts_molar_volume"
+      low: 630.0
+      high: 710.0
+      family: "ts_family"
+    v_hc_dope_base:
+      path: "model.v_hc_dope_base"
+      low: 835.0
+      high: 875.0
+      family: "chain_volume_family"
+    v_ch2:
+      path: "model.v_ch2"
+      low: 26.5
+      high: 28.7
+      family: "chain_volume_family"
+    v_ch_ch:
+      path: "model.v_ch_ch"
+      low: 39.2
+      high: 43.2
+      family: "double_bond_family"
+    delta_v_ether:
+      path: "model.delta_v_ether"
+      low: -20.0
+      high: -10.0
+      family: "linkage_family"
+
+tier2:
+  top_n_drivers: 4
+  ranking_subset: "hosted_35C"
+  ranking_metric: "max_abs_pct_delta"
+
+summaries:
+  subsets:
+    all_rows:
+      filters: []
+    pure_75C:
+      filters:
+        - {column: "temp", op: "eq", value: 75}
+        - {column: "is_pure", op: "eq", value: true}
+    dope_host_35C:
+      filters:
+        - {column: "temp", op: "eq", value: 35}
+        - {column: "lipid_guest", op: "eq", value: "DOPE-DAG"}
+        - {column: "frac_guest", op: "eq", value: 0.0}
+    hosted_35C:
+      filters:
+        - {column: "temp", op: "eq", value: 35}
+        - {column: "is_hosted", op: "eq", value: true}

@@ -1,0 +1,23 @@
+name: etherlipids-r-figures
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.3
+  - r-ape
+  - r-here
+  - r-tidyverse
+  - r-tidymodels
+  - r-httr
+  - r-ggpubr
+  - bioconductor-treeio
+  - bioconductor-ggtree
+  - r-drc
+  - r-fancova
+  - r-mgcv
+  - r-pracma
+  - r-patchwork
+  - r-cowplot
+  - r-pbapply
+  - r-lmtest
+  - r-bsda

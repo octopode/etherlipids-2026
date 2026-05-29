@@ -1,0 +1,44 @@
+DATASET_BINARY
+SEPARATOR	TAB
+DATASET_LABEL	Ether lipid genes
+COLOR	#333333
+FIELD_LABELS	plasm	alkyl	agps
+FIELD_COLORS	#1b9e77	#d95f02	#7570b3
+FIELD_SHAPES	1	1	1
+DATA
+Actinomycetes	1	0	0
+Alphaproteobacteria	1	0	0
+Aquificia	1	0	0
+Bacilli	1	0	0
+Bacteroidia	1	0	1
+Brachyspiria	1	0	0
+Caldisericia	1	0	1
+Campylobacteria	1	0	0
+Chitinivibrionia	1	0	0
+Chlamydiia	1	0	0
+Clostridia	1	1	1
+Coriobacteriia	1	0	0
+Deferribacteres	0	0	0
+Desulfobacteria	1	0	1
+Desulfobulbia	1	0	0
+Desulfotomaculia	1	1	0
+Desulfovibrionia	1	0	0
+Dictyoglomia	0	0	1
+Fusobacteriia	1	0	1
+Gammaproteobacteria	1	0	1
+Halanaerobiia	1	0	1
+Holophagae	1	0	1
+Myxococcia	1	0	1
+Negativicutes	1	0	1
+Peptococcia	1	1	1
+Planctomycetia	0	0	1
+Synergistia	1	0	0
+Syntrophobacteria	1	0	1
+Syntrophomonadia	1	0	0
+Terriglobia	1	0	1
+Thermoanaerobacteria	1	1	1
+Thermoanaerobaculia	0	0	1
+Thermodesulfobacteria	1	0	1
+Thermosediminibacteria	1	1	0
+Thermotogae	1	0	1
+Vicinamibacteria	0	0	1

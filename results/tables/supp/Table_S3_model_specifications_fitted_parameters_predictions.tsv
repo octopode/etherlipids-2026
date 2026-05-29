@@ -1,0 +1,85 @@
+section	response	entry_type	label	estimate_value	std_error_value	estimate_display	std_error_display	units_or_notes
+model summary	c	formula	Model formula			c ~ C(lipid_ts) + press + 0		identity
+model summary	c	fit metric	Pseudo-AICc	-8.1985E+03		-8198.5		
+model summary	c	fit metric	RMSE	6.03E-04		6.03<i>×</i>10<sup>-4</sup>		
+model summary	c	fit metric	Weighted RMSE	6.41E-04		6.41<i>×</i>10<sup>-4</sup>		
+model summary	c	fit metric	Weighted RSS	2.85E-04		2.85<i>×</i>10<sup>-4</sup>		
+model summary	c	fit metric	n rows	6.90E+02		690		
+model summary	h_eff	formula	Model formula			np.log(h_eff) ~ C(lipid_ts) + press + I(press**2) + 0		log
+model summary	h_eff	fit metric	Pseudo-AICc	-2.9052E+03		-2905.2		
+model summary	h_eff	fit metric	RMSE	2.92E-02		0.0292		
+model summary	h_eff	fit metric	Weighted RMSE	2.97E-02		0.0297		
+model summary	h_eff	fit metric	Weighted RSS	6.17E-01		0.617		
+model summary	h_eff	fit metric	n rows	7.01E+02		701		
+raw coefficients	c	0-bar condition estimate	diacyl POPE, 0% w/w TS	-3.7441E-02	7.4E-05	-0.037441	7.4<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	diacyl POPE, 6% w/w TS	-3.5515E-02	7.7E-05	-0.035515	7.7<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	diacyl POPE, 12% w/w TS	-3.5027E-02	6.2E-05	-0.035027	6.2<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	monoalkyl POPE, 0% w/w TS	-3.8043E-02	7.4E-05	-0.038043	7.4<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	monoalkyl POPE, 6% w/w TS	-3.6508E-02	8.6E-05	-0.036508	8.6<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	monoalkyl POPE, 12% w/w TS	-3.7910E-02	7.6E-05	-0.03791	7.6<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	dialkyl POPE, 0% w/w TS	-4.0743E-02	7.6E-05	-0.040743	7.6<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	dialkyl POPE, 6% w/w TS	-4.0432E-02	8.0E-05	-0.040432	8<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	dialkyl POPE, 12% w/w TS	-4.0295E-02	6.2E-05	-0.040295	6.2<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	diacyl SOPE, 0% w/w TS	-3.7137E-02	7.4E-05	-0.037137	7.4<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	diacyl SOPE, 6% w/w TS	-3.5565E-02	7.6E-05	-0.035565	7.6<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	diacyl SOPE, 12% w/w TS	-3.5423E-02	8.0E-05	-0.035423	8<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	plasmenyl SOPE, 0% w/w TS	-4.1043E-02	7.7E-05	-0.041043	7.7<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	plasmenyl SOPE, 6% w/w TS	-3.9846E-02	8.4E-05	-0.039846	8.4<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	0-bar condition estimate	plasmenyl SOPE, 12% w/w TS	-4.0764E-02	7.6E-05	-0.040764	7.6<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> (Å<sup>-1</sup>)
+raw coefficients	c	common term	Pressure slope	3.822E-06	3.6E-08	3.822<i>×</i>10<sup>-6</sup>	3.6<i>×</i>10<sup>-8</sup>	Å<sup>-1</sup> bar<sup>-1</sup>
+raw coefficients	h_eff	0-bar condition estimate	diacyl POPE, 0% w/w TS	2.29408E+00	2.9E-04	2.29408	2.9<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	diacyl POPE, 6% w/w TS	2.24411E+00	3.3E-04	2.24411	3.3<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	diacyl POPE, 12% w/w TS	2.18422E+00	2.5E-04	2.18422	2.5<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	monoalkyl POPE, 0% w/w TS	2.27577E+00	3.0E-04	2.27577	3<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	monoalkyl POPE, 6% w/w TS	2.22168E+00	3.3E-04	2.22168	3.3<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	monoalkyl POPE, 12% w/w TS	2.15689E+00	3.2E-04	2.15689	3.2<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	dialkyl POPE, 0% w/w TS	2.24936E+00	3.2E-04	2.24936	3.2<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	dialkyl POPE, 6% w/w TS	2.18980E+00	3.3E-04	2.1898	3.3<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	dialkyl POPE, 12% w/w TS	2.13163E+00	2.6E-04	2.13163	2.6<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	diacyl SOPE, 0% w/w TS	2.35181E+00	2.9E-04	2.35181	2.9<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	diacyl SOPE, 6% w/w TS	2.29960E+00	3.2E-04	2.2996	3.2<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	diacyl SOPE, 12% w/w TS	2.23983E+00	3.3E-04	2.23983	3.3<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	plasmenyl SOPE, 0% w/w TS	2.32157E+00	3.2E-04	2.32157	3.2<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	plasmenyl SOPE, 6% w/w TS	2.26541E+00	3.4E-04	2.26541	3.4<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	0-bar condition estimate	plasmenyl SOPE, 12% w/w TS	2.20540E+00	3.2E-04	2.2054	3.2<i>×</i>10<sup>-4</sup>	log(<i>h</i><sub>eff</sub>) intercept
+raw coefficients	h_eff	common term	Pressure quadratic term	7.36E-09	1.8E-10	7.36<i>×</i>10<sup>-9</sup>	1.8<i>×</i>10<sup>-10</sup>	log(<i>h</i><sub>eff</sub>) bar<sup>-2</sup>
+raw coefficients	h_eff	common term	Pressure slope	7.925E-05	3.7E-07	7.925<i>×</i>10<sup>-5</sup>	3.7<i>×</i>10<sup>-7</sup>	log(<i>h</i><sub>eff</sub>) bar<sup>-1</sup>
+0-bar predictions	c	prediction	diacyl POPE, 0% w/w TS	-3.7441E-02	7.4E-05	-0.037441	7.4<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	diacyl POPE, 6% w/w TS	-3.5515E-02	7.7E-05	-0.035515	7.7<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	diacyl POPE, 12% w/w TS	-3.5027E-02	6.2E-05	-0.035027	6.2<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	monoalkyl POPE, 0% w/w TS	-3.8043E-02	7.4E-05	-0.038043	7.4<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	monoalkyl POPE, 6% w/w TS	-3.6508E-02	8.6E-05	-0.036508	8.6<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	monoalkyl POPE, 12% w/w TS	-3.7910E-02	7.6E-05	-0.03791	7.6<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	dialkyl POPE, 0% w/w TS	-4.0743E-02	7.6E-05	-0.040743	7.6<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	dialkyl POPE, 6% w/w TS	-4.0432E-02	8.0E-05	-0.040432	8<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	dialkyl POPE, 12% w/w TS	-4.0295E-02	6.2E-05	-0.040295	6.2<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	diacyl SOPE, 0% w/w TS	-3.7137E-02	7.4E-05	-0.037137	7.4<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	diacyl SOPE, 6% w/w TS	-3.5565E-02	7.6E-05	-0.035565	7.6<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	diacyl SOPE, 12% w/w TS	-3.5423E-02	8.0E-05	-0.035423	8<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	plasmenyl SOPE, 0% w/w TS	-4.1043E-02	7.7E-05	-0.041043	7.7<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	plasmenyl SOPE, 6% w/w TS	-3.9846E-02	8.4E-05	-0.039846	8.4<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	c	prediction	plasmenyl SOPE, 12% w/w TS	-4.0764E-02	7.6E-05	-0.040764	7.6<i>×</i>10<sup>-5</sup>	<i>c</i><sub>0</sub> at 0 bar (Å<sup>-1</sup>)
+0-bar predictions	h_eff	prediction	diacyl POPE, 0% w/w TS	9.9153E+00	2.9E-03	9.9153	0.0029	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	diacyl POPE, 6% w/w TS	9.4320E+00	3.1E-03	9.432	0.0031	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	diacyl POPE, 12% w/w TS	8.8837E+00	2.2E-03	8.8837	0.0022	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	monoalkyl POPE, 0% w/w TS	9.7354E+00	2.9E-03	9.7354	0.0029	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	monoalkyl POPE, 6% w/w TS	9.2228E+00	3.1E-03	9.2228	0.0031	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	monoalkyl POPE, 12% w/w TS	8.6442E+00	2.7E-03	8.6442	0.0027	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	dialkyl POPE, 0% w/w TS	9.4816E+00	3.0E-03	9.4816	0.003	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	dialkyl POPE, 6% w/w TS	8.9335E+00	3.0E-03	8.9335	0.003	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	dialkyl POPE, 12% w/w TS	8.4286E+00	2.2E-03	8.4286	0.0022	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	diacyl SOPE, 0% w/w TS	1.05045E+01	3.1E-03	10.5045	0.0031	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	diacyl SOPE, 6% w/w TS	9.9702E+00	3.2E-03	9.9702	0.0032	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	diacyl SOPE, 12% w/w TS	9.3918E+00	3.1E-03	9.3918	0.0031	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	plasmenyl SOPE, 0% w/w TS	1.01917E+01	3.3E-03	10.1917	0.0033	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	plasmenyl SOPE, 6% w/w TS	9.6351E+00	3.2E-03	9.6351	0.0032	<i>h</i><sub>eff</sub> at 0 bar (Å)
+0-bar predictions	h_eff	prediction	plasmenyl SOPE, 12% w/w TS	9.0739E+00	2.9E-03	9.0739	0.0029	<i>h</i><sub>eff</sub> at 0 bar (Å)
+35C hosted guest-c0 predictions	c_guest	prediction	diacyl POPE, 12% w/w TS	-2.213E-02	6.7E-04	-0.02213	6.7<i>×</i>10<sup>-4</sup>	Guest <i>c</i><sub>0</sub> at 0 bar and 35°C (Å<sup>-1</sup>)
+35C hosted guest-c0 predictions	c_guest	prediction	monoalkyl POPE, 12% w/w TS	-2.392E-02	3.2E-04	-0.02392	3.2<i>×</i>10<sup>-4</sup>	Guest <i>c</i><sub>0</sub> at 0 bar and 35°C (Å<sup>-1</sup>)
+35C hosted guest-c0 predictions	c_guest	prediction	dialkyl POPE, 12% w/w TS	-3.073E-02	4.6E-04	-0.03073	4.6<i>×</i>10<sup>-4</sup>	Guest <i>c</i><sub>0</sub> at 0 bar and 35°C (Å<sup>-1</sup>)
+35C hosted guest-c0 predictions	c_guest	prediction	diacyl SOPE, 11% w/w TS	-2.308E-02	3.1E-04	-0.02308	3.1<i>×</i>10<sup>-4</sup>	Guest <i>c</i><sub>0</sub> at 0 bar and 35°C (Å<sup>-1</sup>)
+35C hosted guest-c0 predictions	c_guest	prediction	plasmenyl SOPE, 11% w/w TS	-2.645E-02	8.2E-04	-0.02645	8.2<i>×</i>10<sup>-4</sup>	Guest <i>c</i><sub>0</sub> at 0 bar and 35°C (Å<sup>-1</sup>)
+35C hosted guest-c0 predictions	c_guest	prediction	diacyl POPC, 12% w/w TS	1.197E-02	2.1E-04	0.01197	2.1<i>×</i>10<sup>-4</sup>	Guest <i>c</i><sub>0</sub> at 0 bar and 35°C (Å<sup>-1</sup>)
+35C hosted guest-c0 predictions	c_guest	prediction	monoalkyl POPC, 12% w/w TS	6.17E-03	3.6E-04	0.00617	3.6<i>×</i>10<sup>-4</sup>	Guest <i>c</i><sub>0</sub> at 0 bar and 35°C (Å<sup>-1</sup>)
+35C hosted guest-c0 predictions	c_guest	prediction	diacyl SOPC, 12% w/w TS	-7.5E-04	3.8E-04	-7.5<i>×</i>10<sup>-4</sup>	3.8<i>×</i>10<sup>-4</sup>	Guest <i>c</i><sub>0</sub> at 0 bar and 35°C (Å<sup>-1</sup>)
+35C hosted guest-c0 predictions	c_guest	prediction	plasmenyl SOPC, 12% w/w TS	-4.89E-03	2.4E-04	-0.00489	2.4<i>×</i>10<sup>-4</sup>	Guest <i>c</i><sub>0</sub> at 0 bar and 35°C (Å<sup>-1</sup>)

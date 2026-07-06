@@ -26,6 +26,7 @@ outputs:
   manuscript_main_plot: "results/figures/main/manuscript_Fig3_AB_ppinv.pdf"
   manuscript_kc_panel_plot: "results/figures/main/manuscript_Fig3_C_ppinv.pdf"
   diagnostic_local_c_plot: "results/figures/scratch/diagnostic_local_c_fits.pdf"
+  diagnostic_local_c_by_lipid_plot: "results/figures/scratch/diagnostic_local_c_fits_by_lipid.pdf"
   diagnostic_local_h_eff_plot: "results/figures/scratch/diagnostic_local_h_eff_fits.pdf"
   diagnostic_local_c_guest_plot: "results/figures/scratch/diagnostic_local_c_guest_fits.pdf"
   diagnostic_global_c_plot: "results/figures/scratch/diagnostic_global_c_robust.pdf"

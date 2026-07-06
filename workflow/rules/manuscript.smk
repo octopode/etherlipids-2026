@@ -75,6 +75,23 @@ rule plot_manuscript_diagnostics:
         "> {log} 2>&1"
 
 
+rule plot_diagnostic_local_c_by_lipid:
+    input:
+        central_tsv=config["outputs"]["central_tsv"],
+    output:
+        pdf=config["outputs"]["diagnostic_local_c_by_lipid_plot"],
+    log:
+        "logs/plot_diagnostic_local_c_by_lipid.log",
+    conda:
+        ANALYSIS_ENV
+    shell:
+        "MPLCONFIGDIR=.snakemake/mplconfig "
+        "python workflow/scripts/plot_diagnostic_local_c_by_lipid.py "
+        "--central {input.central_tsv} "
+        "--output {output.pdf} "
+        "> {log} 2>&1"
+
+
 rule summarize_h_eff_model_comparison:
     input:
         summary_tsv=config["outputs"]["global_model_summary_tsv"],

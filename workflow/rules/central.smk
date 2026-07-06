@@ -32,6 +32,7 @@ rule all:
         config["outputs"]["manuscript_fig4_luzzatti_plot"],
         config["outputs"]["manuscript_fig4d_plot"],
         config["outputs"]["diagnostic_local_c_plot"],
+        config["outputs"]["diagnostic_local_c_by_lipid_plot"],
         config["outputs"]["diagnostic_local_h_eff_plot"],
         config["outputs"]["diagnostic_local_c_guest_plot"],
         config["outputs"]["diagnostic_global_c_plot"],

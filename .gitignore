@@ -10,10 +10,16 @@ __pycache__/
 *$py.class
 
 # Project-specific
-*.dat
 Rplots*
 logs
 resources
+
+# Raw SAXS profile subsets kept out of the public dataset
+data/raw/profiles/temp_dm/
+data/raw/profiles/coreg/
+data/raw/profiles/DOPE_osmos/
+data/raw/profiles/osmoswell/
+data/raw/profiles/not_used/
 
 # C extensions
 *.so
